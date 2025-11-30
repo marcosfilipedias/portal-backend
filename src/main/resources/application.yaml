@@ -2,13 +2,14 @@ spring:
   application:
     name: portal
   datasource:
-    url: jdbc:h2:mem:mylocaldb
-    username: sa
-    password: password
-    driverClassName: org.h2.Driver
+    url: jdbc:postgresql://localhost:5432/meu_banco
+    username: postgres
+    password: senha123
+    driver-class-name: org.postgresql.Driver
   jpa:
-    database-platform: org.hibernate.dialect.H2Dialect
-
+    hibernate:
+      ddl-auto: update
+    show-sql: true
 server:
   port: 8080
   servlet:
