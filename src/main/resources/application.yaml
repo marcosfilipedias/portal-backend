@@ -2,13 +2,13 @@ spring:
   application:
     name: portal
   datasource:
-    url: jdbc:postgresql://localhost:5432/meu_banco
+    url: jdbc:postgresql://localhost:5432/postgres_dev_db
     username: postgres
     password: senha123
     driver-class-name: org.postgresql.Driver
   jpa:
     hibernate:
-      ddl-auto: update
+      ddl-auto: none
     show-sql: true
 server:
   port: 8080
