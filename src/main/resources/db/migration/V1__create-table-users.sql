@@ -4,4 +4,4 @@ create table users(
     created_at date not null,
     updated_at date null,
     deleted_at date null
-)
+);
