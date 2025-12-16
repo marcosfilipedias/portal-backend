@@ -1,13 +1,11 @@
 package com.demo.portal.controller;
 
-import com.demo.portal.dto.LoginRequest;
-import com.demo.portal.dto.LoginResponse;
-import com.demo.portal.dto.RegisterRequest;
-import com.demo.portal.dto.StandartResponse;
+import com.demo.portal.dto.*;
 import com.demo.portal.service.AuthService;
 import org.springframework.http.ResponseEntity;
-import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.Date;
 
 @RestController
 @RequestMapping("/api/auth")
@@ -20,9 +18,9 @@ public class AuthController {
     }
 
     @GetMapping("/ping")
-    public ResponseEntity<StandartResponse> ping() {
-        return ResponseEntity.ok().body(
-                new StandartResponse(200, "PONG"));
+    public ResponseEntity<PingResponse> ping() {
+        return ResponseEntity.ok(
+                new PingResponse("pong", new Date(), 200));
     }
 
     @PostMapping("/register")
